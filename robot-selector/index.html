@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05070A">
+  <meta name="description" content="Use the ULIXES facility configurator to receive a preliminary C40 or C55 commercial cleaning robot recommendation based on facility type, cleanable area, floor count, and flooring.">
+  <title>Commercial Cleaning Robot Selector | ULIXES</title>
+  <link rel="canonical" href="https://www.example.com/robot-selector/">
+  <link rel="alternate" hreflang="en-ca" href="https://www.example.com/robot-selector/">
+  <link rel="alternate" hreflang="fr-ca" href="https://www.example.com/fr/selecteur-robot/">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../shared/site-transition.css">
+  <link rel="stylesheet" href="../shared/i18n.css">
+</head>
+<body data-ulx-page="robot-selector">
+  <main id="ulx-selector" class="ulx-selector" aria-labelledby="ulx-selector-title">
+    <div class="ulx-bg-grid" aria-hidden="true"></div>
+    <div class="ulx-bg-orbit ulx-bg-orbit--one" aria-hidden="true"></div>
+    <div class="ulx-bg-orbit ulx-bg-orbit--two" aria-hidden="true"></div>
+    <div class="ulx-pointer-glow" data-pointer-glow aria-hidden="true"></div>
+
+    <header class="ulx-topbar">
+      <a class="ulx-brand" href="../index.html" aria-label="Return to ULIXES home" data-ulx-route data-route-title="ULIXES HOME" data-route-code="MAIN WEBSITE">
+        <picture>
+          <source srcset="assets/images/ulixes-logo.webp" type="image/webp">
+          <img src="assets/images/ulixes-logo.png" width="1054" height="321" alt="ULIXES AI Solutions">
+        </picture>
+      </a>
+      <div class="ulx-topbar__system">
+        <span class="ulx-live-dot" aria-hidden="true"></span>
+        <span>FACILITY MATCH ENGINE</span>
+        <strong>ONLINE</strong>
+      </div>
+      <nav class="ulx-topbar__meta" aria-label="Website modules">
+        <a href="../index.html" data-ulx-route data-route-title="ULIXES HOME" data-route-code="MAIN WEBSITE">HOME</a>
+        <a href="../products/index.html" data-ulx-route data-route-title="CLEANING ROBOTS" data-route-code="PRODUCT SYSTEM">PRODUCTS</a>
+        <a href="../payment-options/index.html" data-ulx-route data-route-title="PAYMENT OPTIONS" data-route-code="ROUTE 02 · ACQUISITION PLANNING">PAYMENT OPTIONS</a>
+      </nav>
+      <div class="ulx-language-switch" data-ulx-language-switch aria-label="Language selection">
+        <a href="?lang=en" data-ulx-lang-choice="en">EN</a><span>/</span><a href="?lang=fr" data-ulx-lang-choice="fr">FR</a>
+      </div>
+    </header>
+
+    <section class="ulx-app-shell" aria-live="polite">
+      <div class="ulx-wizard" data-wizard>
+        <div class="ulx-wizard__head">
+          <div>
+            <span class="ulx-kicker">ULIXES FACILITY CONFIGURATOR</span>
+            <h1 id="ulx-selector-title">Find the Right Robot for Your Facility</h1>
+            <p>Answer four practical questions to receive a transparent preliminary match between KLEENBOT C40 and C55.</p>
+          </div>
+          <div class="ulx-step-counter" aria-label="Progress">
+            <span>STEP</span>
+            <strong data-step-current>01</strong>
+            <i>/</i>
+            <span>04</span>
+          </div>
+        </div>
+
+        <div class="ulx-progress" aria-hidden="true">
+          <span class="ulx-progress__track"></span>
+          <span class="ulx-progress__fill" data-progress-fill></span>
+          <i class="is-active"></i><i></i><i></i><i></i>
+        </div>
+
+        <div class="ulx-step-stage" data-step-stage>
+          <!-- STEP 01 -->
+          <section class="ulx-step is-active" data-step="0" aria-labelledby="step-building-title">
+            <div class="ulx-step__header">
+              <span class="ulx-step__label">01 · FACILITY PROFILE</span>
+              <h2 id="step-building-title">What type of building are you cleaning?</h2>
+              <p>Select the environment that best represents the main cleaning area.</p>
+            </div>
+            <div class="ulx-option-grid ulx-option-grid--building" role="radiogroup" aria-label="Building type">
+              <button class="ulx-option-card" type="button" data-option-group="building" data-value="mall" role="radio" aria-checked="false">
+                <span class="ulx-option-card__index">01</span>
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 52V20h44v32M18 20V12h28v8M20 30h8v8h-8zm16 0h8v8h-8zM20 44h8v8h-8zm16 0h8v8h-8z"/></svg>
+                <strong>Shopping Mall / Retail</strong><small>Open corridors, public traffic, mixed commercial zones</small>
+              </button>
+              <button class="ulx-option-card" type="button" data-option-group="building" data-value="office" role="radio" aria-checked="false">
+                <span class="ulx-option-card__index">02</span>
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 54V10h32v44M24 18h6m4 0h6m-16 9h6m4 0h6m-16 9h6m4 0h6M27 54V44h10v10"/></svg>
+                <strong>Office Building</strong><small>Entrances, corridors, lobbies, shared work areas</small>
+              </button>
+              <button class="ulx-option-card" type="button" data-option-group="building" data-value="school" role="radio" aria-checked="false">
+                <span class="ulx-option-card__index">03</span>
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 26 32 12l24 14-24 14L8 26Zm10 8v14m28-14v14M14 52h36M32 40v12"/></svg>
+                <strong>School / Institution</strong><small>Hallways, gyms, entrances, recurring daily routes</small>
+              </button>
+              <button class="ulx-option-card" type="button" data-option-group="building" data-value="hospital" role="radio" aria-checked="false">
+                <span class="ulx-option-card__index">04</span>
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 54V12h36v42M24 22h16M32 14v16M22 38h6m8 0h6M27 54V44h10v10"/></svg>
+                <strong>Hospital / Healthcare</strong><small>High-frequency cleaning and controlled operating zones</small>
+              </button>
+              <button class="ulx-option-card" type="button" data-option-group="building" data-value="warehouse" role="radio" aria-checked="false">
+                <span class="ulx-option-card__index">05</span>
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 27 32 12l24 15v27H8V27Zm10 27V34h28v20M24 40h16M24 47h16"/></svg>
+                <strong>Warehouse / Parking</strong><small>Large hard-floor zones, loading areas, concrete surfaces</small>
+              </button>
+              <button class="ulx-option-card" type="button" data-option-group="building" data-value="hotel" role="radio" aria-checked="false">
+                <span class="ulx-option-card__index">06</span>
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 52V16h40v36M20 24h8v8h-8zm16 0h8v8h-8zM20 38h8v8h-8zm16 0h8v8h-8zM8 52h48"/></svg>
+                <strong>Hotel / Public Venue</strong><small>Lobbies, event areas, guest-facing commercial spaces</small>
+              </button>
+            </div>
+          </section>
+
+          <!-- STEP 02 -->
+          <section class="ulx-step" data-step="1" aria-labelledby="step-area-title" hidden>
+            <div class="ulx-step__header">
+              <span class="ulx-step__label">02 · CLEANABLE AREA</span>
+              <h2 id="step-area-title">How much floor area needs routine cleaning?</h2>
+              <p>Use total cleanable area across all included floors. Exclude offices, storage rooms, or zones the robot will not enter.</p>
+            </div>
+            <div class="ulx-area-control">
+              <div class="ulx-area-readout">
+                <span>ESTIMATED AREA</span>
+                <strong data-area-output>2,500</strong><em>m²</em>
+                <small data-area-class>SMALL–MEDIUM FACILITY</small>
+              </div>
+              <div class="ulx-slider-wrap">
+                <input id="facility-area" type="range" min="300" max="20000" step="100" value="2500" aria-label="Total cleanable area in square metres">
+                <div class="ulx-slider-scale" aria-hidden="true"><span>300</span><span>3,000</span><span>10,000</span><span>20,000 m²</span></div>
+              </div>
+              <div class="ulx-preset-row" aria-label="Area presets">
+                <button type="button" data-area-preset="1000">1,000 m²</button>
+                <button type="button" data-area-preset="2500" class="is-active">2,500 m²</button>
+                <button type="button" data-area-preset="4000">4,000 m²</button>
+                <button type="button" data-area-preset="8000">8,000 m²</button>
+                <button type="button" data-area-preset="15000">15,000 m²</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- STEP 03 -->
+          <section class="ulx-step" data-step="2" aria-labelledby="step-floors-title" hidden>
+            <div class="ulx-step__header">
+              <span class="ulx-step__label">03 · VERTICAL DISTRIBUTION</span>
+              <h2 id="step-floors-title">How many floors are included?</h2>
+              <p>Floor count helps estimate how the total area is distributed. Elevator access and map strategy still require a site assessment.</p>
+            </div>
+            <div class="ulx-floor-control">
+              <button class="ulx-floor-button" type="button" data-floor-action="decrease" aria-label="Decrease floor count">−</button>
+              <div class="ulx-floor-number"><strong data-floor-output>1</strong><span>FLOOR</span></div>
+              <button class="ulx-floor-button" type="button" data-floor-action="increase" aria-label="Increase floor count">+</button>
+            </div>
+            <div class="ulx-floor-summary">
+              <div><span>AVERAGE PER FLOOR</span><strong data-area-per-floor>2,500 m²</strong></div>
+              <div><span>DEPLOYMENT MODE</span><strong data-deployment-mode>SINGLE MAP</strong></div>
+              <div><span>PLANNING NOTE</span><strong data-floor-note>DIRECT ROUTE SETUP</strong></div>
+            </div>
+          </section>
+
+          <!-- STEP 04 -->
+          <section class="ulx-step" data-step="3" aria-labelledby="step-flooring-title" hidden>
+            <div class="ulx-step__header">
+              <span class="ulx-step__label">04 · FLOOR SURFACE</span>
+              <h2 id="step-flooring-title">What is the primary floor type?</h2>
+              <p>Choose the surface covering most of the cleanable area.</p>
+            </div>
+            <div class="ulx-option-grid ulx-option-grid--floor" role="radiogroup" aria-label="Floor type">
+              <button class="ulx-option-card ulx-option-card--floor" type="button" data-option-group="flooring" data-value="smooth" role="radio" aria-checked="false">
+                <span class="ulx-surface-swatch ulx-surface-swatch--smooth" aria-hidden="true"></span>
+                <strong>Smooth Hard Floor</strong><small>Tile, marble, vinyl, sealed stone, polished surfaces</small>
+              </button>
+              <button class="ulx-option-card ulx-option-card--floor" type="button" data-option-group="flooring" data-value="textured" role="radio" aria-checked="false">
+                <span class="ulx-surface-swatch ulx-surface-swatch--textured" aria-hidden="true"></span>
+                <strong>Concrete / Textured Hard Floor</strong><small>Epoxy, warehouse concrete, parking or industrial surfaces</small>
+              </button>
+              <button class="ulx-option-card ulx-option-card--floor" type="button" data-option-group="flooring" data-value="mixed-hard" role="radio" aria-checked="false">
+                <span class="ulx-surface-swatch ulx-surface-swatch--mixed" aria-hidden="true"></span>
+                <strong>Mixed Hard Floors</strong><small>Several hard surfaces across connected cleaning zones</small>
+              </button>
+              <button class="ulx-option-card ulx-option-card--floor" type="button" data-option-group="flooring" data-value="carpet-mix" role="radio" aria-checked="false">
+                <span class="ulx-surface-swatch ulx-surface-swatch--carpet" aria-hidden="true"></span>
+                <strong>Short-Pile Carpet + Hard Floor</strong><small>Mixed carpet and hard-floor routes requiring flexible cleaning modes</small>
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <div class="ulx-wizard__actions">
+          <button class="ulx-nav-button ulx-nav-button--back" type="button" data-back disabled>
+            <span aria-hidden="true">←</span> Back
+          </button>
+          <div class="ulx-selection-status" data-selection-status>SELECT ONE OPTION TO CONTINUE</div>
+          <button class="ulx-nav-button ulx-nav-button--next" type="button" data-next disabled>
+            <span data-next-label>Continue</span><span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+
+      <aside class="ulx-digital-twin" aria-label="Live facility visualization">
+        <div class="ulx-digital-twin__head">
+          <span>LIVE FACILITY MODEL</span>
+          <strong data-twin-status>AWAITING INPUT</strong>
+        </div>
+        <div class="ulx-twin-canvas" data-twin-canvas>
+          <div class="ulx-twin-scan" aria-hidden="true"></div>
+          <svg class="ulx-twin-svg" viewBox="0 0 720 680" role="img" aria-labelledby="twin-title twin-desc">
+            <title id="twin-title">Interactive facility digital twin</title>
+            <desc id="twin-desc">An isometric facility model that updates as building type, area, floor count and floor surface are selected.</desc>
+            <defs>
+              <linearGradient id="floorFill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#142236"/><stop offset="1" stop-color="#08111F"/></linearGradient>
+              <linearGradient id="floorActive" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0E4264"/><stop offset="1" stop-color="#0A1C2D"/></linearGradient>
+              <filter id="routeGlow"><feGaussianBlur stdDeviation="5"/></filter>
+              <pattern id="surfaceGrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#6F879F" stroke-opacity=".15"/></pattern>
+            </defs>
+            <g class="ulx-twin-base">
+              <path d="M86 480 350 334 638 492 374 638Z" fill="#03060A" stroke="#24364A" stroke-width="2"/>
+              <path d="M86 480 374 638 374 656 86 498Z" fill="#050A10"/>
+              <path d="M374 638 638 492 638 510 374 656Z" fill="#09131F"/>
+            </g>
+            <g data-floor-stack></g>
+            <g class="ulx-twin-route">
+              <path data-route-glow d="M196 477 268 437 342 478 418 436 510 486" fill="none" stroke="#00A3FF" stroke-width="13" opacity=".15" filter="url(#routeGlow)"/>
+              <path data-route-path d="M196 477 268 437 342 478 418 436 510 486" fill="none" stroke="#00A3FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 12"/>
+              <circle data-route-start cx="196" cy="477" r="8" fill="#00A3FF"/>
+              <circle data-route-node cx="342" cy="478" r="8" fill="#08111F" stroke="#00A3FF" stroke-width="3"/>
+              <circle data-route-end cx="510" cy="486" r="9" fill="#FF2D2D"/>
+              <circle data-route-agent cx="196" cy="477" r="7" fill="#B8ECFF" stroke="#00A3FF" stroke-width="2"/>
+            </g>
+          </svg>
+          <div class="ulx-twin-readout ulx-twin-readout--one"><span>TYPE</span><strong data-summary-building>UNSET</strong></div>
+          <div class="ulx-twin-readout ulx-twin-readout--two"><span>AREA</span><strong data-summary-area>2,500 m²</strong></div>
+          <div class="ulx-twin-readout ulx-twin-readout--three"><span>LEVELS</span><strong data-summary-floors>01</strong></div>
+          <div class="ulx-twin-readout ulx-twin-readout--four"><span>SURFACE</span><strong data-summary-flooring>UNSET</strong></div>
+        </div>
+        <div class="ulx-twin-footer">
+          <div><span>MODEL</span><strong>RULE-BASED PRELIMINARY MATCH</strong></div>
+          <div><span>OUTPUT</span><strong>C40 / C55</strong></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Analysis overlay -->
+    <section class="ulx-analysis" data-analysis hidden aria-labelledby="analysis-title">
+      <div class="ulx-analysis__visual" aria-hidden="true">
+        <div class="ulx-analysis-ring ulx-analysis-ring--outer"></div>
+        <div class="ulx-analysis-ring ulx-analysis-ring--inner"></div>
+        <div class="ulx-analysis-core"><span>ULX</span><strong>AI</strong></div>
+        <span class="ulx-analysis-beam"></span>
+      </div>
+      <div class="ulx-analysis__content">
+        <span class="ulx-kicker">FACILITY PROFILE LOCKED</span>
+        <h2 id="analysis-title">Calculating the Best Operational Fit</h2>
+        <ol class="ulx-analysis-list">
+          <li><i></i><span>Parsing facility geometry</span><strong>QUEUED</strong></li>
+          <li><i></i><span>Checking surface compatibility</span><strong>QUEUED</strong></li>
+          <li><i></i><span>Estimating cleaning range</span><strong>QUEUED</strong></li>
+          <li><i></i><span>Comparing C40 and C55 capabilities</span><strong>QUEUED</strong></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Result view -->
+    <section class="ulx-result" data-result hidden aria-labelledby="result-title">
+      <div class="ulx-result__topline">
+        <span><i></i> MATCH COMPLETE</span>
+        <button type="button" data-reset>Run New Analysis</button>
+      </div>
+      <div class="ulx-result__grid">
+        <div class="ulx-result-media" data-result-media>
+          <div class="ulx-result-media__label"><span>RECOMMENDED PLATFORM</span><strong data-result-model-code>C40</strong></div>
+          <div class="ulx-result-media__image-wrap" data-tilt-card>
+            <div class="ulx-result-media__shutter ulx-result-media__shutter--left" aria-hidden="true"></div>
+            <div class="ulx-result-media__shutter ulx-result-media__shutter--right" aria-hidden="true"></div>
+            <img data-result-image src="assets/images/keenon-c40-official.jpg" width="750" height="1200" alt="KLEENBOT C40 commercial cleaning robot">
+            <span class="ulx-result-media__scan" aria-hidden="true"></span>
+          </div>
+          <div class="ulx-fit-meter">
+            <span>PRELIMINARY FIT</span>
+            <div><i data-fit-bar></i></div>
+            <strong data-fit-label>STRONG</strong>
+          </div>
+        </div>
+
+        <div class="ulx-result-copy">
+          <span class="ulx-kicker">ULIXES PRELIMINARY RECOMMENDATION</span>
+          <h2 id="result-title">Your facility is best matched with <strong data-result-model>C40</strong>.</h2>
+          <p class="ulx-result-copy__summary" data-result-summary></p>
+
+          <div class="ulx-result-reasons">
+            <h3>Why this model</h3>
+            <ul data-result-reasons></ul>
+          </div>
+
+          <div class="ulx-spec-grid" data-result-specs></div>
+
+          <div class="ulx-result-note">
+            <span>IMPORTANT</span>
+            <p data-result-note>This recommendation is a preliminary rule-based match. Passage widths, elevator access, traffic patterns, docking, water access, and cleaning objectives must be confirmed during a site assessment.</p>
+          </div>
+
+          <div class="ulx-result-actions">
+            <!-- FUTURE PRODUCT LINK: replace href when the product page is ready -->
+            <a class="ulx-result-button ulx-result-button--primary" href="../products/index.html?model=c40" data-product-link data-ulx-route data-route-title="KLEENBOT PRODUCT" data-route-code="PRODUCT SYSTEM">View Recommended Product</a>
+            <!-- FUTURE CONTACT LINK: replace href when the assessment form is ready -->
+            <a class="ulx-result-button ulx-result-button--secondary" href="../index.html#ulx-contact" data-assessment-link data-ulx-route data-route-title="SITE ASSESSMENT" data-route-code="MAIN WEBSITE · CONTACT">Request Site Assessment</a>
+          </div>
+        </div>
+      </div>
+      <div class="ulx-result__alternative">
+        <span>ALTERNATIVE PLATFORM</span>
+        <p data-alternative-note></p>
+      </div>
+    </section>
+
+    <footer class="ulx-app-footer">
+      <span>ULIXES AI SOLUTIONS · MONTRÉAL, QUÉBEC, CANADA</span>
+      <p>Preliminary selector only. Final equipment selection requires a facility assessment and confirmation of operating conditions.</p>
+      <nav aria-label="Website navigation"><a href="../index.html" data-ulx-route data-route-title="ULIXES HOME" data-route-code="MAIN WEBSITE">Home</a><a href="../products/index.html" data-ulx-route data-route-title="CLEANING ROBOTS" data-route-code="PRODUCT SYSTEM">Products</a><a href="../payment-options/index.html" data-ulx-route data-route-title="PAYMENT OPTIONS" data-route-code="ROUTE 02 · ACQUISITION PLANNING">Payment Options</a><a href="../account/index.html?mode=register" data-ulx-route data-route-title="CREATE ULIXES ACCOUNT" data-route-code="IDENTITY NETWORK · ENROLLMENT">Register</a></nav>
+    </footer>
+  </main>
+
+  <script src="../shared/i18n.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="../shared/site-transition.js" defer></script>
+</body>
+</html>
